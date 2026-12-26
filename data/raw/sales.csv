@@ -1,0 +1,51 @@
+order_id,order_date,customer_id,category,product,city,quantity,unit_price,status
+ORD-1001,2025-01-05,CUST-001,Eletrônicos,Fone Bluetooth,São Paulo,2,199.90,completed
+ORD-1002,06/01/2025,CUST-002,Casa e Cozinha,Cafeteira Elétrica,Rio de Janeiro,1,349.50, Completed 
+ORD-1003,2025-01-10,CUST-003,Livros,Python para Dados,Belo Horizonte,3,89.90,completed
+ORD-1004,12/01/2025,CUST-004,Moda,Jaqueta Jeans,Curitiba,1,279.00,cancelled
+ORD-1005,2025-01-15,CUST-001,Eletrônicos,Mouse Sem Fio,São Paulo,1,129.90,completed
+ORD-1006,2025-01-18,CUST-005,Esportes,Garrafa Térmica,Porto Alegre,2,79.90,CONCLUÍDO
+ORD-1007,20/01/2025,CUST-006,Casa e Cozinha,Jogo de Panelas,São Paulo,1,459.00,completed
+ORD-1008,2025-01-25,CUST-007,Livros,SQL Prático,Salvador,2,74.50,pending
+ORD-1009,2025-02-02,CUST-008,Eletrônicos,Teclado Mecânico,São Paulo,1,389.00,completed
+ORD-1010,04/02/2025,CUST-002,Moda,Tênis Casual,Rio de Janeiro,1,319.90,completed
+ORD-1011,2025-02-07,CUST-009,Esportes,Tapete de Yoga,Curitiba,2,119.50,completed
+ORD-1012,2025-02-11,CUST-010,Eletrônicos,Monitor 24",Belo Horizonte,1,899.00,completed
+ORD-1013,14/02/2025,CUST-011,Livros,Arquitetura Limpa,Porto Alegre,1,99.00,Cancelado
+ORD-1014,2025-02-19,CUST-003,Casa e Cozinha,Liquidificador,Belo Horizonte,1,219.90,completed
+ORD-1015,2025-02-22,CUST-012,Eletrônicos,Webcam HD,São Paulo,2,249.00,completed
+ORD-1015,2025-02-22,CUST-012,Eletrônicos,Webcam HD,São Paulo,2,249.00,completed
+ORD-1016,2025-03-01,CUST-013,Moda,Mochila Urbana,Rio de Janeiro,1,229.00,completed
+ORD-1017,03/03/2025,CUST-001,Livros,Estatística Aplicada,São Paulo,2,94.00,completed
+ORD-1018,2025-03-08,CUST-014,Esportes,Kit Halteres,Salvador,1,359.00,completed
+ORD-1019,12/03/2025,CUST-015,Casa e Cozinha,Air Fryer,Curitiba,1,499.90,completed
+ORD-1020,2025-03-16,CUST-016,Eletrônicos,SSD 1TB,Rio de Janeiro,1,429.00,cancelled
+ORD-1021,2025-03-20,CUST-004,Moda,Camiseta Básica,Curitiba,3,59.90,completed
+ORD-1022,25/03/2025,CUST-017,Livros,Engenharia de Dados,São Paulo,1,115.00,completed
+ORD-1023,2025-03-28,CUST-008,Eletrônicos,Hub USB-C,São Paulo,2,149.00,completed
+ORD-1024,2025-04-02,CUST-018,Casa e Cozinha,Aspirador Vertical,Belo Horizonte,1,589.00,completed
+ORD-1025,05/04/2025,CUST-019,Esportes,Bicicleta Ergométrica,São Paulo,1,1499.00,completed
+ORD-1026,2025-04-09,CUST-005,Moda,Relógio Esportivo,Porto Alegre,1,449.00,Pendente
+ORD-1027,13/04/2025,CUST-020,Eletrônicos,Caixa de Som Bluetooth,Rio de Janeiro,2,279.00,completed
+ORD-1028,2025-04-17,CUST-010,Livros,Machine Learning,Belo Horizonte,2,129.00,completed
+ORD-1029,2025-04-21,CUST-021,Casa e Cozinha,Batedeira,Salvador,1,289.00,completed
+ORD-1030,24/04/2025,CUST-006,Eletrônicos,Carregador Portátil,São Paulo,2,139.90,completed
+ORD-1030,24/04/2025,CUST-006,Eletrônicos,Carregador Portátil,São Paulo,2,139.90,completed
+ORD-1031,2025-05-03,CUST-022,Esportes,Corda de Pular,Curitiba,3,49.90,completed
+ORD-1032,06/05/2025,CUST-012,Moda,Óculos de Sol,São Paulo,1,259.00,completed
+ORD-1033,2025-05-10,CUST-023,Eletrônicos,Headset Gamer,Porto Alegre,1,399.00,completed
+ORD-1034,14/05/2025,CUST-007,Casa e Cozinha,Purificador de Água,Salvador,1,649.00,cancelled
+ORD-1035,2025-05-18,CUST-024,Livros,Design de APIs,Rio de Janeiro,2,84.00,completed
+ORD-1036,2025-05-22,CUST-015,Eletrônicos,Tablet 10",Curitiba,1,1299.00,completed
+ORD-1037,26/05/2025,CUST-001,Casa e Cozinha,Conjunto de Facas,São Paulo,1,189.90,completed
+ORD-1038,2025-05-29,CUST-025,Esportes,Mochila Hidratação,Belo Horizonte,2,169.00,completed
+ORD-1039,2025-06-02,CUST-013,Eletrônicos,Smartwatch,Rio de Janeiro,1,799.00,completed
+ORD-1040,05/06/2025,CUST-026,Moda,Calça Chino,São Paulo,2,189.00,completed
+ORD-1041,2025-06-09,CUST-017,Livros,IA Generativa,São Paulo,2,109.00,completed
+ORD-1042,12/06/2025,CUST-027,Casa e Cozinha,Ferro a Vapor,Porto Alegre,1,239.00,completed
+ORD-1043,2025-06-15,CUST-019,Esportes,Tênis de Corrida,São Paulo,1,549.00,completed
+ORD-1044,18/06/2025,CUST-028,Eletrônicos,Roteador Wi-Fi 6,Curitiba,1,469.00,completed
+ORD-1045,2025-06-21,CUST-020,Livros,Clean Code,Rio de Janeiro,1,119.00,cancelled
+ORD-1046,24/06/2025,CUST-029,Moda,Casaco Moletom,Belo Horizonte,2,199.00,completed
+ORD-1047,2025-06-27,CUST-030,Casa e Cozinha,Máquina de Café Expresso,São Paulo,1,899.00,completed
+ORD-1048,2025-06-29,CUST-014,Esportes,Luva de Treino,Salvador,2,69.90,pending
